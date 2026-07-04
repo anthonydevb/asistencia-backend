@@ -12,6 +12,7 @@ async function bootstrap() {
       'http://localhost:5173',   // Vite (si usas)
       'capacitor://localhost',   // Capacitor iOS
       'ionic://localhost',       // Capacitor Android
+      'https://asistencia-cetpro.netlify.app'
     ],
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
